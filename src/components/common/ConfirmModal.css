@@ -1,0 +1,108 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+}
+
+.modal-card {
+  background: white;
+  border-radius: 16px;
+  padding: 32px 28px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: none;
+  border: none;
+  color: #9ca3af;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.modal-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  font-size: 1.8rem;
+}
+.modal-icon.danger {
+  background: #fee2e2;
+  color: #dc2626;
+}
+.modal-icon.warning {
+  background: #fffbeb;
+  color: #f59e0b;
+}
+.modal-icon.primary {
+  background: #e0f2f1;
+  color: #0f766e;
+}
+
+.modal-card h3 {
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+  color: #111827;
+}
+.modal-card p {
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+.modal-btn {
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.modal-btn.cancel {
+  background: #f3f4f6;
+  color: #374151;
+}
+.modal-btn.cancel:hover {
+  background: #e5e7eb;
+}
+.modal-btn.confirm.danger {
+  background: #dc2626;
+  color: white;
+}
+.modal-btn.confirm.danger:hover {
+  background: #b91c1c;
+}
+.modal-btn.confirm.warning {
+  background: #f59e0b;
+  color: white;
+}
+.modal-btn.confirm.warning:hover {
+  background: #d97706;
+}
+.modal-btn.confirm.primary {
+  background: #0f766e;
+  color: white;
+}
+.modal-btn.confirm.primary:hover {
+  background: #115e59;
+}

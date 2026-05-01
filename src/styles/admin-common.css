@@ -1,0 +1,221 @@
+/* =============================================
+   ADMIN COMMON – shared layout, modal, tables
+   ============================================= */
+
+/* Page header (used in all admin pages) */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.page-header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+}
+.total-badge {
+  background: #e0f2f1;
+  color: #00796b;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Search bar (used in orders, products, users) */
+.search-bar-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  margin-bottom: 24px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.search-bar-card input {
+  flex: 1;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  outline: none;
+}
+.search-bar-card input:focus {
+  border-color: #00796b;
+}
+.search-bar-card button {
+  background: #00796b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Table card (wraps the table) */
+.table-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Base table styling */
+.base-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.base-table th {
+  text-align: left;
+  padding: 12px 16px;
+  background: #f9f9f9;
+  font-size: 0.85rem;
+  color: #555;
+  font-weight: 600;
+}
+.base-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.bold {
+  font-weight: 600;
+}
+.muted {
+  color: #888;
+}
+.primary {
+  color: #00796b;
+}
+.text-danger {
+  color: #dc3545;
+}
+.no-data {
+  text-align: center;
+  color: #888;
+  padding: 40px;
+}
+
+/* Action buttons inside table */
+.action-btns {
+  display: flex;
+  gap: 6px;
+}
+
+/* Status / Badge classes */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge-primary {
+  background: #e0f2f1;
+  color: #00796b;
+}
+.badge-success {
+  background: #d4edda;
+  color: #155724;
+}
+.badge-warning {
+  background: #fff3cd;
+  color: #856404;
+}
+.badge-danger {
+  background: #f8d7da;
+  color: #721c24;
+}
+.badge-info {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+/* Modal (used by Categories, Discounts, etc.) */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+.modal-content {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  width: 90%;
+  max-width: 520px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.modal-header h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+.close-modal {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: #666;
+}
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+/* Pagination */
+.pagination-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+.pagination-row button {
+  background: white;
+  border: 1px solid #e0e0e0;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.pagination-row button.active {
+  background: #00796b;
+  color: white;
+  border-color: #00796b;
+}
+.pagination-row button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* Spinner & Loader (already existed in global, but re-define if needed) */
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #e0e0e0;
+  border-top-color: #00796b;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.page-loader {
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+}

@@ -1,0 +1,216 @@
+/* =============================================
+   CHECKOUT ULTRA COMPACT – one screen
+   ============================================= */
+.ck-compact {
+  background: #f9fafb;
+  min-height: 100vh;
+  padding: 20px 16px;
+}
+
+.ck-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+/* Progress */
+.ck-progress {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 18px;
+}
+.ck-step-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f3f4f6;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #6b7280;
+  transition: all 0.2s;
+}
+.ck-step-btn.active {
+  background: #0f766e;
+  color: white;
+}
+.ck-step-num {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+}
+
+/* Cards */
+.ck-card {
+  margin-bottom: 16px;
+}
+.ck-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Rows */
+.ck-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.ck-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  background: #f9fafb;
+  transition: border-color 0.2s;
+}
+.ck-input:focus {
+  outline: none;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+  background: white;
+}
+
+/* Buttons */
+.ck-btn-primary {
+  background: #0f766e;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+.ck-btn-primary:hover {
+  background: #115e59;
+}
+.ck-btn-outline {
+  background: white;
+  color: #0f766e;
+  border: 1px solid #0f766e;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+/* Payment row */
+.ck-payment-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.ck-pay-btn {
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+  font-size: 0.85rem;
+}
+.ck-pay-btn.selected {
+  background: #0f766e;
+  color: white;
+  border-color: #0f766e;
+}
+.ck-pay-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Coupon inline */
+.ck-coupon-inline {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.ck-coupon-inline .ck-input {
+  flex: 1;
+}
+.ck-coupon-inline .ck-btn-primary,
+.ck-coupon-inline .ck-btn-outline {
+  width: auto;
+  margin-top: 0;
+}
+.ck-coupon-msg {
+  color: #059669;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+/* Summary block */
+.ck-summary-block {
+  background: #f9fafb;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+/* Order summary */
+.ck-order-summary {
+  background: #f9fafb;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+.ck-summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #374151;
+  padding: 4px 0;
+}
+.ck-summary-row.total {
+  font-weight: 700;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 8px;
+  margin-top: 8px;
+}
+.ck-summary-row.discount {
+  color: #059669;
+}
+
+/* Buttons row */
+.ck-btns-row {
+  display: flex;
+  gap: 10px;
+}
+.ck-place-btn {
+  flex: 1;
+  margin-top: 0;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .ck-row {
+    flex-direction: column;
+  }
+}

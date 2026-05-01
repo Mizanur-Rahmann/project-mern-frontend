@@ -1,0 +1,244 @@
+/* ========== PRODUCTS PAGE NEW – modern filter sidebar + grid ========== */
+.products-page-new {
+  background: #f8f9fa;
+  min-height: 60vh;
+  padding: 20px 0;
+}
+.products-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header bar */
+.products-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.products-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+}
+.products-count {
+  color: #666;
+  font-size: 0.9rem;
+}
+.products-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.filter-toggle {
+  display: none;
+  background: white;
+  border: 1px solid #e0e0e0;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+.filter-toggle:hover {
+  background: #f0f0f0;
+}
+.sort-select {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Main layout */
+.products-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* Filter sidebar */
+.filter-sidebar {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.filter-header h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.clear-filters {
+  background: none;
+  border: none;
+  color: #dc3545;
+  font-weight: 500;
+  cursor: pointer;
+}
+.filter-block {
+  margin-bottom: 20px;
+}
+.filter-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+  display: block;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 0 10px;
+}
+.search-box input {
+  border: none;
+  padding: 10px 8px;
+  flex: 1;
+  outline: none;
+}
+.filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.filter-chip {
+  background: #f5f5f5;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.filter-chip input {
+  display: none;
+}
+.filter-chip.active {
+  background: #00796b;
+  color: white;
+}
+.filter-chip:hover:not(.active) {
+  border-color: #00796b;
+  color: #00796b;
+}
+.price-range {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.price-range input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Products main area */
+.products-main {
+  min-height: 400px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+.empty-products {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 16px;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 30px;
+}
+.pagination button {
+  background: white;
+  border: 1px solid #e0e0e0;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+.pagination button.active {
+  background: #00796b;
+  color: white;
+  border-color: #00796b;
+}
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* Mobile filter overlay */
+.filter-overlay {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .products-layout {
+    grid-template-columns: 1fr;
+  }
+  .filter-sidebar {
+    display: none; /* hide desktop sidebar on mobile */
+  }
+  .filter-toggle {
+    display: flex; /* show filter toggle on mobile */
+  }
+  .filter-overlay {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .filter-panel-mobile {
+    background: white;
+    width: 100%;
+    max-height: 80vh;
+    border-radius: 20px 20px 0 0;
+    padding: 20px;
+    overflow-y: auto;
+  }
+  .mobile-filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+}

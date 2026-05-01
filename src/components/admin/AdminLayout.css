@@ -1,0 +1,227 @@
+/* =============================================
+   ADMIN LAYOUT FRESH – compact sidebar, logout below Discounts
+   ============================================= */
+.admin-layout-fresh {
+  display: flex;
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+/* ---------- Sidebar ---------- */
+.admin-sidebar-fresh {
+  width: 220px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  z-index: 200;
+  transition: transform 0.3s ease;
+  padding: 16px 0;
+}
+
+/* Brand */
+.sidebar-brand-fresh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px 20px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 12px;
+}
+.brand-link-fresh {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #111827;
+}
+.brand-icon-fresh {
+  font-size: 1.5rem;
+}
+.brand-text-fresh {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f766e;
+}
+.mobile-close-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+/* Navigation */
+.sidebar-nav-fresh {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 8px;
+}
+
+.nav-item-fresh {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #374151;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition:
+    background 0.2s,
+    color 0.2s;
+  border: none;
+  background: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+}
+.nav-item-fresh:hover {
+  background: #f3f4f6;
+  color: #0f766e;
+}
+.nav-item-fresh.active {
+  background: #ccfbf1;
+  color: #0f766e;
+  font-weight: 600;
+}
+.nav-icon-fresh {
+  font-size: 1.15rem;
+  width: 20px;
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.nav-label-fresh {
+  flex: 1;
+}
+
+/* Divider before logout */
+.nav-divider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 12px 8px 8px;
+}
+
+/* Logout button */
+.logout-btn-fresh {
+  color: #dc2626;
+}
+.logout-btn-fresh:hover {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ---------- Main area ---------- */
+.admin-main-fresh {
+  flex: 1;
+  margin-left: 220px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+
+/* Topbar */
+.admin-topbar-fresh {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  color: #374151;
+}
+.topbar-page-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111827;
+}
+.topbar-right {
+  display: flex;
+  align-items: center;
+}
+.topbar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.topbar-avatar {
+  width: 32px;
+  height: 32px;
+  background: #0f766e;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.topbar-user-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Content area */
+.admin-content-fresh {
+  padding: 24px;
+  flex: 1;
+}
+
+/* Overlay for mobile */
+.sidebar-overlay {
+  display: none;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .admin-sidebar-fresh {
+    transform: translateX(-100%);
+  }
+  .admin-sidebar-fresh.mobile-open {
+    transform: translateX(0);
+  }
+  .mobile-menu-btn {
+    display: block;
+  }
+  .mobile-close-btn {
+    display: block;
+  }
+  .admin-main-fresh {
+    margin-left: 0;
+  }
+  .sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 199;
+  }
+}

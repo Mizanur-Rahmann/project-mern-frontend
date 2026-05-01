@@ -1,0 +1,139 @@
+.card-new {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.card-new:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-img-box {
+  position: relative;
+  background: #f9fafb;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+.card-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 8px;
+}
+.card-badge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: #0f766e;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.card-badge.sold {
+  background: #6b7280;
+}
+.card-wish-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  cursor: pointer;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+  font-size: 0.9rem;
+}
+.card-wish-btn:hover {
+  color: #ef4444;
+  border-color: #ef4444;
+}
+
+.card-body {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.card-cat {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+.card-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.3;
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.card-rating {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+.card-pricing {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.card-price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+.card-old {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+.card-cart-btn {
+  margin-top: auto;
+  width: 100%;
+  background: #0f766e;
+  color: #fff;
+  border: none;
+  padding: 6px 0;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.card-cart-btn:hover {
+  background: #115e59;
+}
+.card-cart-btn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}

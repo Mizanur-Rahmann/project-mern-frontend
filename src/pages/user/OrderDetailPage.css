@@ -1,0 +1,287 @@
+/* Order detail page – user side */
+.order-detail-user {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #0f766e;
+  font-weight: 500;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.order-header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+}
+.order-date {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+.order-status-badge {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+.order-status-badge.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+.order-status-badge.confirmed,
+.order-status-badge.info {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+.order-status-badge.processing {
+  background: #e0f2f1;
+  color: #0f766e;
+}
+.order-status-badge.shipped {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+.order-status-badge.delivered {
+  background: #d4edda;
+  color: #155724;
+}
+.order-status-badge.cancelled {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Stepper */
+.user-stepper {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+  position: relative;
+}
+.user-stepper::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: #e5e7eb;
+  z-index: 0;
+}
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 1;
+  flex: 1;
+  text-align: center;
+}
+.step-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid #d1d5db;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #9ca3af;
+  transition: all 0.3s;
+}
+.step-item.completed .step-circle {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: white;
+}
+.step-item.active .step-circle {
+  border-color: #0f766e;
+  color: #0f766e;
+}
+.step-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-transform: capitalize;
+}
+.step-item.completed .step-label,
+.step-item.active .step-label {
+  color: #0f766e;
+  font-weight: 600;
+}
+
+/* Items list */
+.order-items-section {
+  margin-bottom: 24px;
+}
+.order-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.order-item-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+.order-item-row img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.item-details {
+  flex: 1;
+}
+.item-name {
+  font-weight: 500;
+  color: #111827;
+}
+.item-details span {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-right: 8px;
+}
+.item-qty {
+  font-size: 0.85rem;
+  color: #374151;
+}
+.item-price {
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Summary */
+.order-summary {
+  background: #f9fafb;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 0.95rem;
+}
+.summary-row.total {
+  font-weight: 700;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 8px;
+  margin-top: 8px;
+}
+
+/* Shipping info */
+.shipping-info {
+  margin-bottom: 20px;
+}
+.shipping-info h3 {
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+.shipping-info p {
+  margin-bottom: 2px;
+  color: #374151;
+}
+
+/* Cancel trigger area */
+.cancel-trigger-area {
+  margin-bottom: 20px;
+  text-align: right;
+}
+
+.cancel-order-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 1px solid #dc2626;
+  color: #dc2626;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.cancel-order-btn:hover {
+  background: #dc2626;
+  color: white;
+}
+
+/* Cancel modal specific */
+.cancel-modal textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  resize: vertical;
+  margin-top: 8px;
+}
+
+.cancel-modal .form-group {
+  margin-top: 16px;
+}
+
+.cancel-modal .modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+/* Reuse .modal-overlay and .modal-card from ConfirmModal if not already imported */
+/* If you already have these styles in ConfirmModal.css, you can skip adding them,
+   but make sure the cancel modal uses the same classes. If not, include them: */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+}
+
+.modal-card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 24px;
+  width: 90%;
+  max-width: 420px;
+  position: relative;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  color: #9ca3af;
+  font-size: 1.2rem;
+  cursor: pointer;
+}

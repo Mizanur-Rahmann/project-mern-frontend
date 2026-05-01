@@ -1,0 +1,8 @@
+/* Admin Discounts – unique styles (if any) */
+
+/* Example: make coupon code bigger */
+.discount-code {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}

@@ -1,0 +1,339 @@
+/* =============================================
+   HATBAZAR HEADER – brand new, distinct style
+   ============================================= */
+.hat-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+/* ---------- Top bar ---------- */
+.hat-top-bar {
+  background: #111827;
+  color: white;
+  font-size: 0.85rem;
+  padding: 6px 0;
+}
+.hat-top-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hat-phone a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+.hat-top-nav {
+  display: flex;
+  gap: 20px;
+}
+.hat-top-nav a {
+  color: #d1d5db;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.hat-top-nav a:hover {
+  color: white;
+}
+
+/* ---------- Main header ---------- */
+.hat-main {
+  padding: 12px 0;
+}
+.hat-main-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  position: relative;
+}
+
+/* Brand */
+.hat-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.hat-brand-icon {
+  font-size: 2.2rem;
+}
+.hat-brand-text {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #0f766e;
+  letter-spacing: -0.5px;
+}
+
+/* Search */
+.hat-search {
+  flex: 1;
+  display: flex;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 6px;
+  overflow: hidden;
+  max-width: 500px;
+  background: #f9fafb;
+  transition: border-color 0.2s;
+}
+.hat-search:focus-within {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+}
+.hat-search-input {
+  flex: 1;
+  border: none;
+  padding: 10px 16px;
+  font-size: 0.9rem;
+  outline: none;
+  background: transparent;
+}
+.hat-search-btn {
+  background: #0f766e;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: background 0.2s;
+}
+.hat-search-btn:hover {
+  background: #115e59;
+}
+
+/* Actions */
+.hat-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-left: auto;
+}
+
+/* Icon buttons (Wishlist, Cart) */
+.hat-icon-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+  transition: color 0.2s;
+  position: relative;
+}
+.hat-icon-btn:hover {
+  color: #0f766e;
+}
+.hat-icon {
+  font-size: 1.6rem;
+}
+.hat-icon-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.hat-cart-count {
+  position: absolute;
+  top: -4px;
+  right: -8px;
+  background: #dc2626;
+  color: white;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 0.65rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+}
+
+/* User menu */
+.hat-user-menu {
+  position: relative;
+}
+.hat-user-trigger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+.hat-user-avatar {
+  width: 36px;
+  height: 36px;
+  background: #0f766e;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: box-shadow 0.2s;
+}
+.hat-user-trigger:hover .hat-user-avatar {
+  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.15);
+}
+
+/* Dropdown card */
+.hat-dropdown-card {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  min-width: 240px;
+  overflow: hidden;
+  z-index: 999;
+  border: 1px solid #e5e7eb;
+}
+.hat-dropdown-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background: #f9fafb;
+}
+.hat-dropdown-avatar {
+  width: 44px;
+  height: 44px;
+  background: #0f766e;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.hat-dropdown-name {
+  font-weight: 600;
+  color: #111827;
+}
+.hat-dropdown-email {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+.hat-dropdown-links {
+  padding: 8px 0;
+}
+.hat-dropdown-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  color: #374151;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+.hat-dropdown-links a:hover {
+  background: #f3f4f6;
+}
+.hat-dropdown-logout {
+  border-top: 1px solid #e5e7eb;
+  padding: 8px 0;
+}
+.hat-dropdown-logout button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  color: #ef4444;
+  background: none;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+.hat-dropdown-logout button:hover {
+  background: #fee2e2;
+}
+
+/* Auth buttons */
+.hat-auth-btns {
+  display: flex;
+  gap: 8px;
+}
+.hat-btn-outline,
+.hat-btn-solid {
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.hat-btn-outline {
+  border: 1.5px solid #d1d5db;
+  color: #374151;
+  background: transparent;
+}
+.hat-btn-outline:hover {
+  border-color: #0f766e;
+  color: #0f766e;
+}
+.hat-btn-solid {
+  background: #0f766e;
+  color: white;
+}
+.hat-btn-solid:hover {
+  background: #115e59;
+}
+
+/* Mobile toggle */
+.hat-mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #374151;
+  cursor: pointer;
+}
+.hat-mobile-nav {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hat-mobile-toggle {
+    display: block;
+  }
+  .hat-main-inner {
+    flex-wrap: wrap;
+  }
+  .hat-search {
+    order: 2;
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+  .hat-actions {
+    margin-left: 0;
+  }
+  .hat-brand {
+    flex: 1;
+    justify-content: center;
+  }
+  .hat-mobile-nav {
+    display: block;
+    background: white;
+    padding: 12px 20px;
+    border-top: 1px solid #e5e7eb;
+  }
+  .hat-mobile-nav a {
+    display: block;
+    padding: 10px 0;
+    color: #374151;
+    text-decoration: none;
+    font-weight: 500;
+  }
+}
